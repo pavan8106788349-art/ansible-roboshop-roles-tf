@@ -5,8 +5,4 @@
   serial: 3
   roles:
   - "{{ component }}"
-<<<<<<< HEAD
 
-=======
-  
->>>>>>> 8fd0a27 (changes made)
