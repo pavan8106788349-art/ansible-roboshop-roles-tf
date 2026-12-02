@@ -1,8 +1,7 @@
-
-- name: "configure {{ component}} server"
-  hosts: "{{ component }}"
+---
+- name: "configure {{ component }} server"
+  hosts: localhost
+  connection: local
   become: yes
-  serial: 3
   roles:
-  - "{{ component }}"
-
+    - "{{ component }}"
