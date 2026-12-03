@@ -23,7 +23,8 @@
 #   ansible.builtin.command: mysql_secure_installation --set-root-pass "{{ lookup('amazon.aws.aws_ssm', '/roboshop/{{ env }}/mysql_root_password', region='us-east-1', decrypt=True) }}"
 
 - name: setup root password
-  ansible.builtin.command: mysql_secure_installation --set-root-pass "{{ lookup('amazon.aws.aws_ssm', '/roboshop/{{ env }}/mysql_root_password, region='us-east-1', decrypt=True) }}"
-
+  ansible.builtin.command:
+    cmd: mysql_secure_installation --set-root-pass "{{ lookup('amazon.aws.aws_ssm', '/roboshop/{{ env }}/mysql_root_password', region='us-east-1', decrypt=True) }}"
+  no_log: true
 #
 
